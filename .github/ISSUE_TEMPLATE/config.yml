@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Opal-Interactive/.github/blob/main/SECURITY.md
+    about: Please report security issues privately, never in a public issue.
+  - name: Commercial work, support or licensing
+    url: https://www.opalinteractive.io/#contact
+    about: Projects, custom development and support agreements go through the project brief.

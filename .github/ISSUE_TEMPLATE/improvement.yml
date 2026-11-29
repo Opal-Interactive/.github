@@ -1,0 +1,11 @@
+name: Suggestion
+description: An idea to improve a public repository.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would change and who it helps. We will tell you whether it fits before anyone writes code.
+    validations:
+      required: true
