@@ -1,12 +1,10 @@
-<img src="opal-mark.png" alt="Opal Interactive" width="64" align="left">
+<img src="opal-mark.png" alt="Opal Interactive" width="56">
 
 # Opal Interactive
 
 **Studio for intelligent and interactive systems.** We design and build AI agents and AI-powered platforms for business, MVPs, and virtual, augmented and mixed reality systems that people actually use.
 
 Based in Costa Rica, working with clients worldwide in English and Spanish.
-
-<br clear="left">
 
 ---
 
